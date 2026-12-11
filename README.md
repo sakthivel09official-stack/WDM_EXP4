@@ -53,6 +53,7 @@ plt.title('Visitor Distribution Across Age Groups')
 plt.show()
 ```
 ### Output:
+
 <img width="687" height="535" alt="image" src="https://github.com/user-attachments/assets/beb054e6-3abb-40c1-8536-1463b84cd0b2" />
 
 
