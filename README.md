@@ -122,6 +122,7 @@ print("Results saved to visitor_segments.csv")
 
 <img width="522" height="157" alt="Screenshot 2026-12-02 204603" src="https://github.com/user-attachments/assets/c2e15e01-121d-419b-b515-ea331f25b249" />
 
+
 <img width="572" height="156" alt="Screenshot 2026-12-02 204612" src="https://github.com/user-attachments/assets/aa935989-5210-493f-9858-55325d346995" />
 
 
@@ -217,7 +218,9 @@ print("Visualization completed successfully!")
 
 <img width="626" height="393" alt="image" src="https://github.com/user-attachments/assets/d3b8e34e-98c9-4321-9e44-b2abd855bd92" />
 
+
 <img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/4b4bca52-33fd-4249-b3d5-4eab172a86c4" />
+
 
 <img width="764" height="470" alt="image" src="https://github.com/user-attachments/assets/4eaafb85-c54c-41d3-8e73-62957f171349" />
 
